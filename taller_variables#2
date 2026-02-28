@@ -1,0 +1,76 @@
+#include <iostream>
+#include <cmath>
+#include <iomanip>
+using namespace std;
+
+const double PI = 3.14159265359;
+
+void ejercicio1() {
+    cout << "=== EJERCICIO 1: Terreno Rectangular ===" << endl;
+    double base, altura;
+    cout << "Ingrese la base: ";
+    cin >> base;
+    cout << "Ingrese la altura: ";
+    cin >> altura;
+    double area = base * altura;
+    double perimetro = 2 * (base + altura);
+    cout << "Area: " << fixed << setprecision(2) << area << endl;
+    cout << "Perimetro: " << perimetro << endl << endl;
+}
+
+void ejercicio2() {
+    cout << "=== EJERCICIO 2: Tanque Cilindrico ===" << endl;
+    double radio, altura;
+    cout << "Ingrese el radio: ";
+    cin >> radio;
+    cout << "Ingrese la altura: ";
+    cin >> altura;
+    double volumen = PI * radio * radio * altura;
+    cout << "Volumen: " << fixed << setprecision(2) << volumen << endl << endl;
+}
+
+void ejercicio3() {
+    cout << "=== EJERCICIO 3: Distancia Directa ===" << endl;
+    double norte, este;
+    cout << "Ingrese la distancia Norte: ";
+    cin >> norte;
+    cout << "Ingrese la distancia Este: ";
+    cin >> este;
+    double distancia = sqrt(norte * norte + este * este);
+    cout << "Distancia en linea recta: " << fixed << setprecision(2) << distancia << endl << endl;
+}
+
+void ejercicio4() {
+    cout << "=== EJERCICIO 4: Area del Triangulo ===" << endl;
+    double base, altura;
+    cout << "Ingrese la base: ";
+    cin >> base;
+    cout << "Ingrese la altura: ";
+    cin >> altura;
+    double area = (base * altura) / 2.0;
+    cout << "Area: " << fixed << setprecision(2) << area << endl << endl;
+}
+
+void ejercicio5() {
+    cout << "=== EJERCICIO 5: Area Superficial del Cilindro ===" << endl;
+    double radio, altura;
+    cout << "Ingrese el radio: ";
+    cin >> radio;
+    cout << "Ingrese la altura: ";
+    cin >> altura;
+    double lateral = 2 * PI * radio * altura;
+    double bases = 2 * PI * radio * radio;
+    double total = lateral + bases;
+    cout << "Area lateral: " << fixed << setprecision(2) << lateral << endl;
+    cout << "Area bases: " << bases << endl;
+    cout << "Area total: " << total << endl;
+}
+
+int main() {
+    ejercicio1();
+    ejercicio2();
+    ejercicio3();
+    ejercicio4();
+    ejercicio5();
+    return 0;
+}
